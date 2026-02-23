@@ -1,6 +1,14 @@
 {
   "name": "lok-onion",
   "version": "1.0.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Matthias1590/lok-onion.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Matthias1590/lok-onion/issues"
+  },
+  "homepage": "https://github.com/Matthias1590/lok-onion#readme",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
